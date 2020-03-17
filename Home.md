@@ -2,4 +2,4 @@
 
 ## Filters Syntax
 
-> ⚠️ **WARNING** Use of the following command is for advanced users only.
+> ⚠️ **WARNING** Use of the following syntax is for advanced users only.
