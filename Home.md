@@ -1,1 +1,5 @@
-> ⚠️ **WARNING** Use of the follow command is for advanced users only.
+# Commands
+
+## Filters Syntax
+
+> ⚠️ **WARNING** Use of the following command is for advanced users only.
